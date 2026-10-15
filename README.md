@@ -37,8 +37,8 @@
 > # Insert TKeyQ, which will boot into the installed FIDO2
 > echo "Castor message" >> msg.txt # Create message
 > tkey-pq-sign-cli -G -p castor.key --uss # Get public key, use uss
-> tkey-pq-sign-cli -S -p castor.key -m msg.txt # Sign message
-> tkey-pq-sign-cli -V -p castor.key # Verify signature
+> tkey-pq-sign-cli -S -p castor.key -m msg.txt --uss # Sign message
+> tkey-pq-sign-cli -V -p castor.key -m msg.txt # Verify signature
 > tkey-pq-sign-cli -r # Reset TKeyQ, which will boot into FIDO2
 > ```
 
