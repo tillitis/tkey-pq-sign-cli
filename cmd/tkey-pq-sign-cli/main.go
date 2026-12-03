@@ -35,10 +35,10 @@ const (
 // nolint:typecheck // Avoid lint error when the embedding file is missing.
 // Build copies the built signer here
 //
-//go:embed pqsigner.bin-v1.0.0
+//go:embed pqsigner.bin-v0.0.1
 var signerBinary []byte
 
-const appName string = "tkey-device-pqsigner 1.0.0"
+const appName string = "tkey-device-pqsigner 0.0.1"
 
 // Use when printing err/diag msgs
 var le = log.New(os.Stderr, "", 0)
