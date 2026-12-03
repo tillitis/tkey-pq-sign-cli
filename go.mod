@@ -2,11 +2,9 @@ module github.com/tillitis/tkey-pq-sign-cli
 
 go 1.27.0
 
-replace github.com/tillitis/tkey-pq-device-sign => ../tkey-pq-device-sign // Custom tkeysign module was needed to adapt to mldsa
-
 require (
 	github.com/spf13/pflag v1.0.5
-	github.com/tillitis/tkey-pq-device-sign v1.0.0
+	github.com/tillitis/tkey-pq-device-sign v0.0.1
 	github.com/tillitis/tkeyclient v1.3.1
 	github.com/tillitis/tkeyutil v0.0.9
 )
